@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <center>
+      <h2>Login In</h2>
+      <form id="login-page">
+        <label>Email:</label>
+        <input type="text" id="email" /><br /><br />
+        <label>Password:</label>
+        <input type="text" id="password" /><br /><br />
+        <button onclick="login()">Login</button><br /><br />
+        <button type="button" onclick="window.location.href='index.html'">
+          Registration
+        </button>
+        <div id="msg"></div>
+      </form>
+    </center>
+    <script src="script.js"></script>
+  </body>
+</html>
